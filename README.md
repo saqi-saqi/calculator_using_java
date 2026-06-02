@@ -1,6 +1,6 @@
 # Calculator Using Java
 
-A simple desktop calculator application built with **Java (Swing GUI)**.  
+A simple desktop calculator application built with **Java (Swing GUI)**.
 The project source is provided in `calculator.rar` and contains a Maven-based Java project (`saqi`) created with NetBeans-style form files.
 
 ## Features
@@ -23,7 +23,7 @@ The project source is provided in `calculator.rar` and contains a Maven-based Ja
 ## Installation / Setup
 
 1. Clone this repository.
-2. Extract `calculator.rar`.
+2. Extract `calculator.rar` using a compatible tool (for example: 7-Zip, WinRAR, or `unrar`).
 3. Open the extracted `saqi` project in your IDE (recommended: NetBeans/IntelliJ/Eclipse).
 
 ## How to Run
